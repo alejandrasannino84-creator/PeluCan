@@ -1,0 +1,401 @@
+
+/* VARIABLES GENERALES */
+
+:root {
+    --color-fondo: #FBF7F5;
+    --color-texto: #40376F;
+    --color-principal: #51428F;
+    --color-secundario: #665B8C;
+    --color-boton: #8062B0;
+    --color-cabecera: #F0E8F7;
+    --color-tarjeta: #F8F1FA;
+    --color-tarjeta-destacada: #F8EAF0;
+    --color-foto: #E9DDF3;
+    --color-blanco: #FFFFFF;
+    --color-contorno: #8062B0;
+
+    --fuente-principal: 'Nunito', sans-serif;
+    --fuente-titulos: 'Quicksand', sans-serif;
+}
+
+
+/* ESTILOS GENERALES */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--fuente-principal);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+h1, h2, h3 {
+    font-family: var(--fuente-titulos);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* CABECERA */
+
+.cabecera {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background-color: var(--color-cabecera);
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--color-principal);
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.logo small {
+    font-size: 0.7rem;
+    letter-spacing: 0.1rem;
+}
+
+.navegacion {
+    display: flex;
+    gap: 1rem;
+}
+
+.navegacion a {
+    color: var(--color-secundario);
+    font-weight: bold;
+}
+
+
+/* HERO INICIO */
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+.hero h1 {
+    color: var(--color-principal);
+    font-size: 1.8rem;
+}
+
+.hero p {
+    color: var(--color-secundario);
+}
+
+.hero-imagen img {
+    width: 100%;
+    max-width: 25rem;
+    border-radius: 1.5rem;
+}
+
+
+/* BOTONES */
+
+.boton {
+    display: inline-block;
+    background-color: var(--color-boton);
+    color: var(--color-blanco);
+    padding: 0.8rem 1.5rem;
+    border-radius: 2rem;
+    font-weight: bold;
+}
+
+
+/* SERVICIOS */
+
+.servicios {
+    padding: 2rem 1rem;
+}
+
+.servicios h2 {
+    text-align: center;
+    color: var(--color-principal);
+    margin-bottom: 1.5rem;
+}
+
+.lista-servicios {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.tarjeta {
+    background-color: var(--color-blanco);
+    padding: 1.5rem;
+    border-radius: 1rem;
+    text-align: center;
+}
+
+.tarjeta h3 {
+    color: var(--color-principal);
+    margin-bottom: 0.5rem;
+}
+
+.tarjeta p {
+    color: var(--color-secundario);
+}
+
+
+/* MENSAJE */
+
+.mensaje {
+    text-align: center;
+    padding: 2rem 1rem;
+    color: var(--color-principal);
+}
+
+.mensaje span {
+    font-size: 2rem;
+}
+
+.mensaje p {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+
+/* PERFIL */
+
+.perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+.perfil h1 {
+    color: var(--color-principal);
+    font-size: 1.8rem;
+}
+
+.perfil h2 {
+    color: var(--color-principal);
+}
+
+.foto-perfil {
+    width: 8rem;
+    height: 8rem;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: var(--color-foto);
+}
+
+.foto-perfil img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.perfil p {
+    color: var(--color-secundario);
+}
+
+
+/* DATOS DEL PERFIL */
+
+.datos-perfil {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    width: 100%;
+    max-width: 30rem;
+    padding: 1rem;
+    background-color: var(--color-blanco);
+    border-radius: 1rem;
+}
+
+.dato {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background-color: var(--color-tarjeta);
+    border-radius: 0.8rem;
+}
+
+.dato-icono {
+    font-size: 1.5rem;
+}
+
+.dato h3 {
+    color: var(--color-principal);
+    margin-bottom: 0.5rem;
+}
+
+.dato p {
+    color: var(--color-secundario);
+}
+
+
+/* PIE DE PÁGINA */
+
+.pie {
+    background-color: var(--color-cabecera);
+    color: var(--color-secundario);
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+.pie p {
+    font-size: 0.9rem;
+}
+
+
+/* TABLET */
+
+@media (min-width: 600px) {
+
+    .cabecera {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .hero {
+        padding: 4rem 2rem;
+    }
+
+    .lista-servicios {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .datos-perfil {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* COMPUTADORA */
+
+@media (min-width: 900px) {
+
+    .lista-servicios {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .datos-perfil {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .hero {
+        padding: 5rem 4rem;
+    }
+
+    .hero-imagen img {
+        max-width: 30rem;
+    }
+
+}
+
+
+/* PSEUDOCLASES Y PSEUDOELEMENTOS */
+
+/* Cuando pasamos el mouse por un enlace */
+
+a:hover {
+    color: var(--color-boton);
+}
+
+/* Cuando seleccionamos un enlace con el teclado */
+
+a:focus {
+    outline: 2px solid var(--color-contorno);
+}
+
+/* Cambia el color de la segunda tarjeta */
+
+.tarjeta:nth-child(2) {
+    background-color: var(--color-tarjeta-destacada);
+}
+
+/* Cambia el borde cuando pasamos el mouse por un dato */
+
+.datos-perfil:has(.dato:hover) {
+    border: 2px solid var(--color-boton);
+}
+
+/* Agrega un detalle antes del título */
+
+.servicios h2::before {
+    content: "🐾 ";
+}
+
+/* Agrega un corazón después del título */
+
+.perfil h1::after {
+    content: " ♡";
+}
+
+
+
+/* TURNOS */
+
+.turnos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 2rem 1rem;
+}
+
+.turnos h1 {
+    color: var(--color-principal);
+    font-size: 1.8rem;
+}
+
+.turnos p {
+    color: var(--color-secundario);
+}
+
+.formulario-turno {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    width: 100%;
+    max-width: 30rem;
+    padding: 1.5rem;
+    background-color: var(--color-blanco);
+    border-radius: 1rem;
+}
+
+.formulario-turno label {
+    color: var(--color-principal);
+    font-weight: bold;
+}
+
+.formulario-turno input,
+.formulario-turno select {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid var(--color-foto);
+    border-radius: 0.5rem;
+    font-family: var(--fuente-principal);
+    color: var(--color-texto);
+}
+
+.formulario-turno .boton {
+    border: none;
+    font-family: var(--fuente-principal);
+    font-size: 1rem;
+    cursor: pointer;
+}

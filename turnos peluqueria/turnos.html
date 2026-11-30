@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PeluCan - Turnos</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <header class="cabecera">
+
+        <a href="index.html" class="logo">
+            <span aria-hidden="true">🐾</span>
+            PeluCan
+            <small>PELUQUERÍA CANINA</small>
+        </a>
+
+        <nav class="navegacion" aria-label="Navegación principal">
+            <a href="index.html">Inicio</a>
+            <a href="perfil.html">Mi perfil</a>
+            <a href="turnos.html" aria-current="page">Turnos</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="turnos">
+
+            <h1>Solicitar un turno</h1>
+
+            <p>Elegí el servicio para tu mascota.</p>
+
+            <form class="formulario-turno">
+
+                <label for="servicio">Servicio</label>
+
+                <select id="servicio" name="servicio">
+                    <option value="">Seleccioná un servicio</option>
+                    <option value="bano">Baño y secado</option>
+                    <option value="corte">Corte de pelo</option>
+                    <option value="unas">Corte de uñas</option>
+                </select>
+
+                <label for="fecha">Fecha</label>
+
+                <input type="date" id="fecha" name="fecha">
+
+                <label for="horario">Horario</label>
+
+                <select id="horario" name="horario">
+                    <option value="">Seleccioná un horario</option>
+                    <option value="09:00">09:00 hs</option>
+                    <option value="10:00">10:00 hs</option>
+                    <option value="11:00">11:00 hs</option>
+                    <option value="14:00">14:00 hs</option>
+                    <option value="15:00">15:00 hs</option>
+                </select>
+
+                <button type="button" class="boton">
+    Confirmar turno
+</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="pie">
+        <p>PeluCan - Peluquería canina 🐾</p>
+    </footer>
+
+</body>
+</html>
